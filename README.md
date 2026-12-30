@@ -17,6 +17,10 @@ Pokémon Dark Cloud 3 is route stop 17 in Pokemon MuseAi Community by Git-FED. N
 
 <p align="center">
   <img src="assets/cover.svg" alt="Pokémon Dark Cloud 3 cover: Max, Monica, sunset village." width="960">
+
+## Gallery
+
+![Pokémon Dark Cloud 3 gallery card](assets/gallery.svg)
 </p>
 
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
